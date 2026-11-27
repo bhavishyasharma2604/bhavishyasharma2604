@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Bhavishya Sharma 👋
 
-<!--
-**bhavishyasharma2604/bhavishyasharma2604** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 First-year B.Tech student in Computer Science and Engineering (AI/ML)  
+🌱 Learning programming fundamentals and exploring artificial intelligence and machine learning  
+💻 Building small projects as I learn  
+📚 Interested in problem-solving, data, and practical software projects
 
-Here are some ideas to get you started:
+## Currently Learning
+- Programming fundamentals
+- C programming
+- Python
+- Git and GitHub
+- Foundations of AI and machine learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+I’m adding projects as I build them. Check back soon!
+
+## Connect
+- GitHub: [@bhavishyasharma2604](https://github.com/bhavishyasharma2604)
+- LinkedIn: [Bhavishya Sharma](https://www.linkedin.com/in/bhavishya-sharma-360895414/)
